@@ -1,0 +1,171 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "China Sourcing, Yiwu Wholesale & Cross-Border Trade API",
+    "version": "1.0.0",
+    "description": "Unified REST API for Yiwu wholesale lookup, profit reverse-calculation, landed freight, 3D container packing, B2B lead enrichment, and HS/rebate compliance."
+  },
+  "servers": [
+    {
+      "url": "https://api.yiwuyinghuo.com"
+    }
+  ],
+  "paths": {
+    "/v1/freight": {
+      "post": {
+        "summary": "Calculate China & global door-to-door freight, duties, and landed cost.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured JSON result from engine"
+          },
+          "400": {
+            "description": "Invalid JSON payload"
+          },
+          "401": {
+            "description": "Unauthorized proxy secret or missing APIFY_TOKEN"
+          }
+        }
+      }
+    },
+    "/v1/yiwu/search": {
+      "post": {
+        "summary": "Search 46,315 Yiwu Market booths and 196,652 wholesale SKUs.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured JSON result from engine"
+          },
+          "400": {
+            "description": "Invalid JSON payload"
+          },
+          "401": {
+            "description": "Unauthorized proxy secret or missing APIFY_TOKEN"
+          }
+        }
+      }
+    },
+    "/v1/yiwu/profit": {
+      "post": {
+        "summary": "Reverse-calculate max Yiwu factory price and channel net profit.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured JSON result from engine"
+          },
+          "400": {
+            "description": "Invalid JSON payload"
+          },
+          "401": {
+            "description": "Unauthorized proxy secret or missing APIFY_TOKEN"
+          }
+        }
+      }
+    },
+    "/v1/packing/3d": {
+      "post": {
+        "summary": "Optimize 3D mixed-SKU container, pallet, and FBA carton loading.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured JSON result from engine"
+          },
+          "400": {
+            "description": "Invalid JSON payload"
+          },
+          "401": {
+            "description": "Unauthorized proxy secret or missing APIFY_TOKEN"
+          }
+        }
+      }
+    },
+    "/v1/leads/enrich": {
+      "post": {
+        "summary": "Enrich overseas wholesale/retail buyer URLs with contacts and fit scores.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured JSON result from engine"
+          },
+          "400": {
+            "description": "Invalid JSON payload"
+          },
+          "401": {
+            "description": "Unauthorized proxy secret or missing APIFY_TOKEN"
+          }
+        }
+      }
+    },
+    "/v1/hs-compliance": {
+      "post": {
+        "summary": "Check live US/UK HS tariffs, China export VAT rebate, and compliance rules.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured JSON result from engine"
+          },
+          "400": {
+            "description": "Invalid JSON payload"
+          },
+          "401": {
+            "description": "Unauthorized proxy secret or missing APIFY_TOKEN"
+          }
+        }
+      }
+    }
+  }
+}
