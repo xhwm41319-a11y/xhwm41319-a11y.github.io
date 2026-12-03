@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>AI Sourcing Tools, APIs &amp; Yiwu Calculators | Yiwu Yinghuo International Trade</title>
+    <meta name="description" content="Official Apify Store tools, MCP server, n8n workflows, and Chrome extension by Yiwu Yinghuo: 46K+ Yiwu booths search, FBA/TikTok profit reverse-calculator, China freight landed cost, 3D container packing, B2B lead enrichment, and HS/rebate compliance." />
+    <meta name="keywords" content="Yiwu supplier API, Yiwu sourcing MCP server, China landed cost calculator API, FBA profit calculator Yiwu, 3D container packing optimizer, n8n ecommerce sourcing workflow, Yiwu Yinghuo" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AI Sourcing Tools, APIs &amp; Automation Suite | Yiwu Yinghuo" />
+    <meta property="og:description" content="Search 46,315 Yiwu booths, reverse-calculate FBA/Shopify net margins, optimize 3D container loading, and automate B2B sourcing via Apify, MCP, n8n, and Chrome." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --navy-950: #060d1d;
+        --navy-900: #0a1730;
+        --navy-850: #0d1d3d;
+        --navy-800: #12264d;
+        --navy-700: #1b3465;
+        --line: rgba(148, 178, 232, 0.16);
+        --line-strong: rgba(148, 178, 232, 0.3);
+        --gold: #e3b34c;
+        --gold-bright: #f2cd72;
+        --gold-deep: #b9862c;
+        --ink: #f2f5fb;
+        --ink-soft: #c3cfe4;
+        --ink-mute: #8fa1c0;
+        --wa: #25d366;
+        --green: #4ade80;
+        --radius: 14px;
+        --font: "Libre Franklin", system-ui, -apple-system, "Segoe UI", sans-serif;
+        --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+        --serif: "Libre Caslon Text", Georgia, serif;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: var(--font);
+        background: var(--navy-950);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; text-decoration: none; }
+      .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+      header.topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: rgba(6, 13, 29, 0.92);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar .wrap {
+        display: flex; align-items: center; justify-content: space-between;
+        padding-top: 16px; padding-bottom: 16px; gap: 16px; flex-wrap: wrap;
+      }
+      .brand-box { display: flex; align-items: center; gap: 12px; }
+      .brand-title { font-weight: 800; letter-spacing: 0.12em; font-size: 14px; text-transform: uppercase; }
+      .brand-title span { color: var(--gold); }
+      .brand-sub { font-size: 11px; color: var(--ink-mute); letter-spacing: 0.05em; display: block; }
+      nav.links { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
+      nav.links a { color: var(--ink-soft); transition: color .2s; }
+      nav.links a:hover { color: #fff; }
+      .btn-nav-wa {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 8px 16px; border-radius: 999px; background: var(--wa);
+        color: #042211 !important; font-weight: 700; font-size: 13.5px;
+      }
+      .btn-nav-wa:hover { background: #34e77a; }
+
+      .hero {
+        padding: 68px 0 52px;
+        border-bottom: 1px solid var(--line);
+        background: radial-gradient(circle at 82% 22%, rgba(27, 52, 101, 0.42) 0%, transparent 62%);
+      }
+      .badge-lead {
+        display: inline-flex; align-items: center; gap: 8px;
+        font-family: var(--mono); font-size: 12px; font-weight: 600;
+        text-transform: uppercase; letter-spacing: 0.08em;
+        padding: 5px 14px; border-radius: 999px;
+        background: rgba(227, 179, 76, 0.12); color: var(--gold-bright);
+        border: 1px solid rgba(227, 179, 76, 0.35); margin-bottom: 18px;
+      }
+      .badge-lead .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+      h1 {
+        font-family: var(--serif); font-size: clamp(30px, 4.3vw, 46px);
+        font-weight: 700; line-height: 1.18; margin: 0 0 18px; color: #fff;
+      }
+      .hero-sub {
+        font-size: clamp(15.5px, 2vw, 18.5px); color: var(--ink-soft);
+        max-width: 820px; margin: 0 0 28px;
+      }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+      .btn-primary {
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 13px 24px; border-radius: 10px;
+        background: var(--gold); color: #081627; font-weight: 700; font-size: 14.5px;
+      }
+      .btn-primary:hover { background: var(--gold-bright); }
+      .btn-secondary {
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 13px 24px; border-radius: 10px;
+        background: var(--navy-850); color: var(--ink); border: 1px solid var(--line-strong);
+        font-weight: 600; font-size: 14.5px;
+      }
+      .btn-secondary:hover { border-color: var(--gold); }
+
+      section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+      .sec-tag {
+        display: inline-block; font-family: var(--mono); font-size: 11.5px;
+        text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 8px;
+      }
+      h2 { font-family: var(--serif); font-size: clamp(24px, 3vw, 32px); margin: 0 0 12px; color: #fff; }
+      .sec-desc { color: var(--ink-soft); max-width: 760px; margin: 0 0 30px; }
+
+      .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px; }
+      .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 22px; }
+
+      .card {
+        background: var(--navy-900); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 24px;
+        display: flex; flex-direction: column; justify-content: space-between;
+        transition: border-color .2s ease, transform .15s ease;
+      }
+      .card:hover { border-color: var(--gold-deep); transform: translateY(-2px); }
+      .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+      .pill {
+        font-family: var(--mono); font-size: 11px; font-weight: 600;
+        padding: 3px 10px; border-radius: 999px;
+      }
+      .pill-live { background: rgba(74, 222, 128, 0.12); color: var(--green); border: 1px solid rgba(74, 222, 128, 0.35); }
+      .pill-soon { background: rgba(227, 179, 76, 0.12); color: var(--gold-bright); border: 1px solid rgba(227, 179, 76, 0.35); }
+      .price-tag { font-family: var(--mono); font-size: 12px; color: var(--gold-bright); font-weight: 600; }
+      .card h3 { font-family: var(--serif); font-size: 20px; margin: 0 0 10px; color: #fff; line-height: 1.3; }
+      .card p { font-size: 14px; color: var(--ink-soft); margin: 0 0 16px; }
+      .bullets { list-style: none; padding: 0; margin: 0 0 18px; }
+      .bullets li { font-size: 13px; color: var(--ink-mute); padding: 3px 0 3px 16px; position: relative; }
+      .bullets li::before { content: "•"; color: var(--gold); position: absolute; left: 0; font-weight: 700; }
+      .card-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+      .btn-sm {
+        display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+        padding: 9px 15px; border-radius: 8px; font-size: 13px; font-weight: 700;
+      }
+      .btn-sm-gold { background: var(--gold); color: #081627; }
+      .btn-sm-gold:hover { background: var(--gold-bright); }
+      .btn-sm-line { background: var(--navy-850); color: var(--ink); border: 1px solid var(--line-strong); }
+      .btn-sm-line:hover { border-color: var(--gold); }
+
+      pre.codebox {
+        background: #040914; border: 1px solid var(--line); border-radius: 10px;
+        padding: 16px; overflow-x: auto; font-family: var(--mono); font-size: 12.5px;
+        color: #cbd5e1; line-height: 1.55; margin: 0;
+      }
+
+      .cta-banner {
+        background: linear-gradient(135deg, var(--navy-850) 0%, var(--navy-900) 100%);
+        border: 1px solid rgba(227, 179, 76, 0.35); border-radius: var(--radius);
+        padding: 32px; display: flex; align-items: center; justify-content: space-between;
+        gap: 24px; flex-wrap: wrap;
+      }
+      footer {
+        padding: 28px 0 42px; text-align: center; font-size: 13px; color: var(--ink-mute);
+      }
+      footer a { color: var(--ink-soft); }
+      footer a:hover { color: var(--gold); }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap">
+        <a href="index.html" class="brand-box">
+          <svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 3c3 8-6 11-6 19a6 6 0 0 0 12 0c0-2-1-3.6-2-5 4 1.6 7 5.4 7 10a11 11 0 1 1-22 0C13 16 21 11 24 3z" fill="#e3b34c"/>
+            <circle cx="24" cy="29" r="4.2" fill="#060d1d"/>
+          </svg>
+          <div>
+            <span class="brand-title">Yiwu <span>Yinghuo</span></span>
+            <span class="brand-sub">AI Sourcing Tools &amp; Cloud APIs</span>
+          </div>
+        </a>
+        <nav class="links">
+          <a href="index.html">Home</a>
+          <a href="freight.html">Freight Assistant</a>
+          <a href="dropship-eu.html">EU Dropshipping</a>
+          <a href="#apify-suite">Cloud Tools</a>
+          <a href="#downloads">MCP / n8n / Chrome</a>
+          <a href="https://wa.me/8613362927411" target="_blank" rel="noopener" class="btn-nav-wa">WhatsApp Desk</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="wrap">
+        <div class="badge-lead"><span class="dot"></span> Live on Apify Store · MCP &amp; AI Agent Ready</div>
+        <h1>China Sourcing, Yiwu Wholesale &amp; Cross-Border Profit Suite</h1>
+        <p class="hero-sub">
+          Built by our Yiwu procurement engineering desk: search 46,315 verified Yiwu International Trade City booths,
+          reverse-calculate Amazon FBA / TikTok / Shopify margins, plan mixed-SKU 3D container loads, enrich B2B buyer leads,
+          and check live US/UK HS tariffs &amp; China export rebates—online or inside your AI workflows.
+        </p>
+        <div class="hero-ctas">
+          <a href="#apify-suite" class="btn-primary">Explore 6 Cloud Tools →</a>
+          <a href="#downloads" class="btn-secondary">Download Chrome Ext, MCP &amp; n8n</a>
+          <a href="freight.html" class="btn-secondary">Free On-Page Freight Calculator</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="apify-suite">
+      <div class="wrap">
+        <span class="sec-tag">Apify Store · Pay-Per-Event APIs</span>
+        <h2>Cloud Sourcing, Logistics &amp; Compliance Tools</h2>
+        <p class="sec-desc">
+          Zero proxy overhead, deterministic calculations, and Limited-Permissions compliance—callable directly via Apify UI, REST API, or Apify's hosted MCP Server (<code>https://mcp.apify.com</code>).
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">LIVE ON APIFY</span>
+                <span class="price-tag">$0.002 / result</span>
+              </div>
+              <h3>Yiwu Market Directory &amp; Product Finder (46K+ Booths)</h3>
+              <p>Bilingual English/Chinese search across 46,315 Yiwu booths and 196,652 wholesale SKUs with parsed District, Gate, Floor, Street, Booth coordinates, CNY/USD prices, and MOQs.</p>
+              <ul class="bullets">
+                <li>21 official Trade City product categories</li>
+                <li>Filters by district (1–6), max USD price, max MOQ &amp; business tenure</li>
+                <li>Privacy-sanitized corporate stall profiles</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a href="https://apify.com/gingery_blowtorch/yiwu-market-supplier-directory" target="_blank" rel="noopener" class="btn-sm btn-sm-gold">Launch on Apify →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">LIVE ON APIFY</span>
+                <span class="price-tag">$0.02 / evaluation</span>
+              </div>
+              <h3>Yiwu Sourcing &amp; Cross-Border Profit Reverse-Calculator</h3>
+              <p>Connects 113K+ priced Yiwu SKUs directly with Yiwu-to-door freight, duties/VAT, and Amazon FBA / TikTok Shop / Shopify / eBay fees to reverse-calculate your maximum factory price ceiling.</p>
+              <ul class="bullets">
+                <li>Outputs break-even &amp; 20%-margin max Yiwu Ex-Works price</li>
+                <li>Filters bait placeholder quotes (≤¥0.05)</li>
+                <li>Tags real Yiwu booths as STRONG_FIT or OVER_BUDGET</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a href="https://apify.com/gingery_blowtorch/yiwu-sourcing-profit-calculator" target="_blank" rel="noopener" class="btn-sm btn-sm-gold">Launch on Apify →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">LIVE ON APIFY</span>
+                <span class="price-tag">$0.01 / shipment</span>
+              </div>
+              <h3>China Import Freight, Container &amp; Landed-Cost Calculator</h3>
+              <p>Multi-mode door-to-door estimates (Ocean LCL/FCL, Air Freight, DHL/UPS/FedEx Express, Rail, Bulk) with LCL-vs-FCL break-even CBM, duties/VAT, and customs checklist.</p>
+              <ul class="bullets">
+                <li>Detailed country &amp; port coverage worldwide</li>
+                <li>Dimensional weight (/6000 air, /5000 express) transparency</li>
+                <li>De minimis &amp; Incoterm (DDP/FOB/EXW) split</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a href="https://apify.com/gingery_blowtorch/china-freight-landed-cost-calculator" target="_blank" rel="noopener" class="btn-sm btn-sm-gold">Launch on Apify →</a>
+              <a href="freight.html" class="btn-sm btn-sm-line">Web Version</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">LIVE ON APIFY</span>
+                <span class="price-tag">$0.01 / plan</span>
+              </div>
+              <h3>Multi-SKU 3D Container, Pallet &amp; Amazon FBA Optimizer</h3>
+              <p>True 3D Extreme-Point mixed-SKU container loading (20GP/40GP/40HQ/45HQ), 2-stage US GMA &amp; EU EPAL palletization, axle center-of-gravity checks, and Amazon FBA box limits audit.</p>
+              <ul class="bullets">
+                <li>Enforces uprightOnly &amp; fragileOnTop stacking physics</li>
+                <li>Flags FBA 25-inch (63.5 cm) &amp; 50-lb (22.68 kg) violations</li>
+                <li>Generates freightCalculatorPayload for direct cost piping</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a href="https://apify.com/gingery_blowtorch/multi-sku-container-fba-optimizer" target="_blank" rel="noopener" class="btn-sm btn-sm-gold">Launch on Apify →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">LIVE ON APIFY</span>
+                <span class="price-tag">$0.005 / lead</span>
+              </div>
+              <h3>B2B Wholesale Buyer, Stockist &amp; Storefront Lead Enricher</h3>
+              <p>Turn Google Maps or store domain lists into qualified B2B buyer leads. Crawls wholesale/stockist/contact pages to extract buying emails, WhatsApp, Faire badges, and 0–100 fit scores.</p>
+              <ul class="bullets">
+                <li>Prioritizes wholesale@ / buying@ / trade@ emails cleanly</li>
+                <li>Detects Shopify, WooCommerce, BigCommerce &amp; Faire</li>
+                <li>Fast pure-HTTP crawler without headless proxy overhead</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a href="https://apify.com/gingery_blowtorch/b2b-wholesale-buyer-lead-enricher" target="_blank" rel="noopener" class="btn-sm btn-sm-gold">Launch on Apify →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-soon">PUBLIC LISTING WITHIN 24H</span>
+                <span class="price-tag">$0.015 / check</span>
+              </div>
+              <h3>China Export Rebate, US/UK HS Tariff &amp; Compliance Matrix</h3>
+              <p>Queries live official USITC HTS &amp; UK HMRC Trade Tariff APIs alongside China export VAT rebate schedules (13% / 9% / 0%), US Section 301 bands, and product compliance rules.</p>
+              <ul class="bullets">
+                <li>Live 10-digit US HTS &amp; UK HMRC commodity rates</li>
+                <li>Post-Dec 2024 China VAT rebate schedule coverage</li>
+                <li>FCC, CE/RoHS, ASTM F963/CPC, EN 71, FDA &amp; UN38.3 matrix</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a href="assets/downloads/openapi-china-trade.json" download class="btn-sm btn-sm-line">View OpenAPI Schema</a>
+              <a href="https://wa.me/8613362927411?text=Hi%2C%20I%27d%20like%20early%20API%20access%20for%20the%20China%20HS%20%26%20Export%20Rebate%20Matrix." target="_blank" rel="noopener" class="btn-sm btn-sm-line">Request Early Access</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads">
+      <div class="wrap">
+        <span class="sec-tag">Free Connectors &amp; Open Distribution Kits</span>
+        <h2>Chrome Extension, MCP Server, n8n Templates &amp; OpenAPI</h2>
+        <p class="sec-desc">
+          Connect our cloud engines directly into your browser, Claude Desktop / Cursor / Dify AI agents, n8n automation canvases, or RapidAPI / custom backends.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">CHROME MV3 EXTENSION</span>
+                <span class="price-tag">Free Package</span>
+              </div>
+              <h3>Yiwu Sourcing &amp; Profit Checker (Browser Extension)</h3>
+              <p>Browse any Amazon, TikTok Shop, Shopify, or eBay product page and extract title, retail price, and channel automatically to check real Yiwu wholesale cost &amp; net margin inside the popup.</p>
+            </div>
+            <div class="card-actions">
+              <a href="assets/downloads/chrome-extension-yiwu-sourcing-checker.zip" download class="btn-sm btn-sm-gold">Download Extension (.zip)</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">n8n AUTOMATION JSON</span>
+                <span class="price-tag">Ready to Import</span>
+              </div>
+              <h3>2 Pre-Built n8n Sourcing &amp; B2B Lead Pipelines</h3>
+              <p>Import straight into n8n Cloud or self-hosted n8n: (1) Product Idea → Yiwu Profit + Live HS Tariff &amp; Rebate Report, and (2) Storefront URLs → Qualified Wholesale Buyer Sheet.</p>
+            </div>
+            <div class="card-actions">
+              <a href="assets/downloads/01-yiwu-sourcing-profit-and-hs-pipeline.json" download class="btn-sm btn-sm-gold">Workflow #1 (Profit+HS)</a>
+              <a href="assets/downloads/02-b2b-wholesale-buyer-enrichment-pipeline.json" download class="btn-sm btn-sm-line">Workflow #2 (B2B Leads)</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">AI AGENT MCP SERVER</span>
+                <span class="price-tag">Claude / Cursor / Dify</span>
+              </div>
+              <h3>Unified China Sourcing &amp; Yiwu Trade MCP Server</h3>
+              <p>Zero-dependency Node.js stdio MCP server (with <code>smithery.yaml</code> &amp; <code>Dockerfile</code>) exposing all 6 tools, or connect straight via Apify's hosted MCP endpoint <code>https://mcp.apify.com</code>.</p>
+              <pre class="codebox">{
+  "mcpServers": {
+    "china-sourcing-yiwu": {
+      "command": "node",
+      "args": ["/path/to/china-sourcing-mcp/src/server.js"],
+      "env": { "APIFY_TOKEN": "YOUR_APIFY_TOKEN" }
+    }
+  }
+}</pre>
+            </div>
+            <div class="card-actions" style="margin-top: 16px;">
+              <a href="assets/downloads/china-sourcing-mcp.zip" download class="btn-sm btn-sm-gold">Download MCP Server (.zip)</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-top">
+                <span class="pill pill-live">OPENAPI 3.0 SPEC</span>
+                <span class="price-tag">REST / RapidAPI Ready</span>
+              </div>
+              <h3>Unified REST API Specification</h3>
+              <p>Standard OpenAPI 3.0.3 schema covering all 6 endpoints (<code>/v1/freight</code>, <code>/v1/yiwu/search</code>, <code>/v1/yiwu/profit</code>, <code>/v1/packing/3d</code>, <code>/v1/leads/enrich</code>, <code>/v1/hs-compliance</code>) for custom ERPs and API gateways.</p>
+            </div>
+            <div class="card-actions">
+              <a href="assets/downloads/openapi-china-trade.json" download class="btn-sm btn-sm-gold">Download openapi.json</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="border-bottom: none;">
+      <div class="wrap">
+        <div class="cta-banner">
+          <div style="max-width: 660px;">
+            <span class="sec-tag">From Data to Real Cargo in Yiwu</span>
+            <h2 style="margin-bottom: 8px;">Found Your Target Booths &amp; Margins?</h2>
+            <p style="margin: 0; color: var(--ink-soft); font-size: 15px;">
+              Our on-the-ground procurement team in Yiwu and Shenzhen handles live stall video verification, physical sample checks, supplier vetting, and LCL/FCL warehouse consolidation.
+            </p>
+            <div style="margin-top: 12px; font-family: var(--mono); font-size: 12px; color: var(--gold);">
+              Yiwu Yinghuo International Trade Co., Ltd. · USCI: 91330782MADW4L2YXG · UNGM: #1265762
+            </div>
+          </div>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="https://wa.me/8613362927411" target="_blank" rel="noopener" class="btn-primary" style="background: var(--wa); color: #042211;">WhatsApp +86 133 6292 7411</a>
+            <a href="mailto:xhwm41319@gmail.com?subject=Yiwu%20Sourcing%20%26%20Verification%20Inquiry" class="btn-secondary">Email Desk</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <p>
+          © 2026 Yiwu Yinghuo International Trade Co., Ltd. |
+          <a href="index.html">Homepage</a> |
+          <a href="freight.html">Freight Assistant</a> |
+          <a href="dropship-eu.html">EU Dropshipping</a> |
+          <a href="jewelry.html">Jewelry Catalog</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
